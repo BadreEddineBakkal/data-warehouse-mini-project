@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  data-env:
+    build: .
+    container_name: data-engineering-env
+    network_mode: "host"  # مهم بزاف باش يشوف localhost ديال البيسي
+    volumes:
+      # كنربطو الدوسي ديال البروجي كامل مع /app لداخل 
+      - ./:/app

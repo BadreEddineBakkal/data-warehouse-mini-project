@@ -1,0 +1,19 @@
+# DuckDB local database files
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+
+# IDE & OS
+.vscode/
+.DS_Store
